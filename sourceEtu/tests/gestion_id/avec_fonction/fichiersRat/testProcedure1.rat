@@ -1,0 +1,7 @@
+void p(){
+  print 12;
+} 
+
+test{
+   p();
+}
